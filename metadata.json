@@ -1,0 +1,6 @@
+{
+  "name": "Alderwick Miniature Poodles",
+  "description": "Registered, health-tested miniature poodle breeder raising calm, home-socialized companions for discerning households.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
