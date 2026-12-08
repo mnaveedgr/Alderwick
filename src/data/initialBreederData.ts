@@ -1,3 +1,8 @@
+import breederPortraitImg from '../assets/images/breeder_about_portrait_1796719489219.jpg';
+import heroPoodleImg from '../assets/images/hero_miniature_poodle_1796719486624.jpg';
+import puppyApricotImg from '../assets/images/puppy_apricot_portrait_1796719488539.jpg';
+import puppyBlackImg from '../assets/images/puppy_black_portrait_1796719488334.jpg';
+import puppyCreamImg from '../assets/images/puppy_cream_portrait_1796719488633.jpg';
 import type {
   BreederConfig,
   FAQItem,
@@ -9,27 +14,25 @@ import type {
 export const BUILTIN_PUPPY_PHOTOS = [
   {
     label: 'Apricot Puppy (Oatmeal Throw)',
-    url: '/src/assets/images/puppy_apricot_portrait_1796719488539.jpg',
+    url: puppyApricotImg,
   },
   {
     label: 'Cream Champagne Puppy (Travertine)',
-    url: '/src/assets/images/puppy_cream_portrait_1796719488633.jpg',
+    url: puppyCreamImg,
   },
   {
     label: 'Raven Black Puppy (Sunroom)',
-    url: '/src/assets/images/puppy_black_portrait_1796719488334.jpg',
+    url: puppyBlackImg,
   },
   {
     label: 'Adult Apricot Miniature (Living Room)',
-    url: '/src/assets/images/hero_miniature_poodle_1796719486624.jpg',
+    url: heroPoodleImg,
   },
 ];
 
-export const HERO_IMAGE_URL =
-  '/src/assets/images/hero_miniature_poodle_1796719486624.jpg';
+export const HERO_IMAGE_URL = heroPoodleImg;
 
-export const BREEDER_PORTRAIT_URL =
-  '/src/assets/images/breeder_about_portrait_1796719489219.jpg';
+export const BREEDER_PORTRAIT_URL = breederPortraitImg;
 
 export const INITIAL_BREEDER_CONFIG: BreederConfig = {
   kennelName: 'Alderwick Miniature Poodles',
@@ -62,7 +65,7 @@ export const INITIAL_PUPPIES: Puppy[] = [
       'Attentive, steady, and affectionate. Settles readily in quiet rooms and shows early enthusiasm for gentle leash and crate routines.',
     fee: '$3,600',
     status: 'Available',
-    imageUrl: '/src/assets/images/puppy_apricot_portrait_1796719488539.jpg',
+    imageUrl: puppyApricotImg,
   },
   {
     id: 'pup-beatrice',
@@ -80,7 +83,7 @@ export const INITIAL_PUPPIES: Puppy[] = [
       'Graceful, observant, and deeply people-oriented. Well suited to an adult household or remote-working companion home.',
     fee: '$3,800',
     status: 'Available',
-    imageUrl: '/src/assets/images/puppy_cream_portrait_1796719488633.jpg',
+    imageUrl: puppyCreamImg,
   },
   {
     id: 'pup-theodore',
@@ -98,7 +101,7 @@ export const INITIAL_PUPPIES: Puppy[] = [
       'Bright-eyed, composed, and highly biddable. Excels at puzzle feeders, early grooming table manners, and calm evening settling.',
     fee: '$3,600',
     status: 'Reserved',
-    imageUrl: '/src/assets/images/puppy_black_portrait_1796719488334.jpg',
+    imageUrl: puppyBlackImg,
   },
 ];
 
